@@ -62,6 +62,6 @@ Thumbs.db
 *.bak
 
 # Datasets and large files
-Dataset/
+
 Original Network Traffic and Log data/
-flagged/
+
